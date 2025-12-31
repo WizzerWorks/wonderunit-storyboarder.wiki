@@ -1,4 +1,6 @@
-Wonder Unit is no longer maintaining the original source code. According to **audionerd**:
+Wonder Unit is no longer maintaining the original source code.
+
+According to **audionerd**:
 
 Officially, Storyboarder for desktop is no longer being maintained by Wonder Unit, Inc. Charles started a new company and is building a web app that incorporates the features of Storyboarder: https://storyboarder.com/.
 
@@ -33,3 +35,9 @@ npm run build
 CSC_IDENTITY_AUTO_DISCOVERY=false electron-builder build -m --arm64 --dir
 open dist/mac-arm64/Storyboarder.app
 `````
+
+# Licensing
+
+Licensing for the Wonder Unit software is very confusing.
+
+Here are the thoughts from the original creator on what the OSS license model should be: [Charles Forman discussion on Wonder Unit web site](https://wonderunit.com/thoughts-on-free-and-open-source/). So based on this document, let's assume that the software is available under the MIT licensing model. WizzerWorks contributions will also be made through the MIT license.
