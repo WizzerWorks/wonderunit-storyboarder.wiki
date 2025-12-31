@@ -19,3 +19,13 @@ Obtain the source from Github:
 `````
 git clone https://github.com/WizzerWorks/wonderunit-storyboarder.git
 `````
+
+## Build Source
+
+Use _npm_ to build the source:
+
+`````
+$ cd server && npm install && cd ..
+$ npm install
+$ npm start
+`````
