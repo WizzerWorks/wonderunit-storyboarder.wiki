@@ -6,12 +6,14 @@ Storyboarder has the following build dependencies:
 
 * Nodejs version 16.20.2
 
-> ![Note]
+>![Note]
 >
-> Use the '_nvm_' tool to install multiple versions of Nodejs if necessary. See [
-](https://github.com/nvm-sh/nvm?tab=readme-ov-file#intro)
+> Use the '_nvm_' tool to install multiple versions of Nodejs if necessary. See [NVM Readme
+](https://github.com/nvm-sh/nvm?tab=readme-ov-file#intro) for more information.
 
-# Retrieve the Source
+# Details
+
+## Retrieve the Source
 
 Obtain the source from Github:
 
