@@ -8,8 +8,8 @@ Storyboarder has the following build dependencies:
 
 >[!Note]
 >
-> Use the Node Version Manager ('_nvm_') tool to install multiple versions of Nodejs if necessary. See [NVM Readme
-](https://github.com/nvm-sh/nvm?tab=readme-ov-file#node-version-manager--- for more information.
+> Use the Node Version Manager ('_nvm_') tool to install multiple versions of Nodejs if necessary. See (NVM Readme
+)[https://github.com/nvm-sh/nvm?tab=readme-ov-file#node-version-manager---] for more information.
 
 # Details
 
