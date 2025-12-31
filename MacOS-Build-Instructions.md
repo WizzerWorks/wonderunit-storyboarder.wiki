@@ -16,8 +16,8 @@ Install _electron-builder_
 
 `````
 npm install electron-builder --save-dev
-
 `````
+
 # Details
 
 ## Retrieve the Source
