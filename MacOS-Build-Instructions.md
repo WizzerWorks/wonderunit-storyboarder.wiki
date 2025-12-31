@@ -22,7 +22,7 @@ npm install electron-builder --save-dev
 
 A gyp_main.py error with 'import gyp # noqa: E402' usually stems from a compatibility issue between node-gyp and your Python version, specifically the removal of the _distutils_ module in Python 3.12.
 
-Install distutil using Homebrew on MacOS:
+Install _distutils_ using Homebrew on MacOS:
 
 `````
 brew install python-setuptools
