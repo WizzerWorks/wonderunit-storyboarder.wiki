@@ -18,6 +18,18 @@ Install _electron-builder_
 npm install electron-builder --save-dev
 `````
 
+## distutils Requirement
+
+A gyp_main.py error with 'import gyp # noqa: E402' usually stems from a compatibility issue between node-gyp and your Python version, specifically the removal of the _distutils_ module in Python 3.12.
+
+Install distutil using Homebrew on MacOS:
+
+`````
+brew install python-setuptools
+`````
+
+See issue [MacOS build error (deasync)](https://github.com/WizzerWorks/wonderunit-storyboarder/issues/2) for more details.
+
 # Details
 
 ## Retrieve the Source
