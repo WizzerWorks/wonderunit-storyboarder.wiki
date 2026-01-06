@@ -1,5 +1,6 @@
 To list what the usage lifecycle scripts are, use '_npm run_' in the project directory.
 
+`````
 % npm run
 Lifecycle scripts included in storyboarder@3.0.0:
   start
@@ -66,3 +67,4 @@ available via `npm run-script`:
     npm-run-all build:*
   deploy:prod
     node ./scripts/deploy.js
+`````
